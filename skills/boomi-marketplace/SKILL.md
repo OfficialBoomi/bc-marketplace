@@ -19,7 +19,7 @@ Use when building an integration and a marketplace recipe exists that could serv
 
 ## Workflow
 
-1. **Search** — Query the Marketplace GraphQL API for published recipes matching the target app or use case. Use curl directly (no authentication required). See [GraphQL API](references/graphql-api.md).
+1. **Search** — Query the Marketplace GraphQL API for published recipes matching the target app or use case. Use curl directly (no authentication required). Search by tags (app, use case) and by keyword (`searchTerm`); page through results. See [GraphQL API](references/graphql-api.md).
 2. **Install** — Create a `marketplace-imports` subfolder inside a project folder (not at the project folder level — nested one level deeper than a project folder that you would create via the boomi-integration skill, so imported samples don't intermingle with real components being built). Install the recipe using the install script with that subfolder's numeric folder ID. See [Bundle API](references/bundle-api.md) for the folder ID decode step.
 3. **Read** — Use the `copiedComponentId` from the install response with the boomi-integration skill's component pulling workflow to fetch the process XML and its dependencies locally.
 4. **Supporting materials** — After installing, run the supporting materials script with the same `artifactSourceId` to save any documents bundled with the recipe (setup guides, PDFs), then read them alongside the components.

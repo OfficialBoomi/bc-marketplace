@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.2.12
+
+- Include AI Agent Recipe and Designer Agent Recipe asset types in marketplace search
+- Document result paging
+- Document keyword search via searchTerm
+
+
 ## 0.2.11
 
 - Make documentation agent-neutral by removing Claude-specific install steps and references
